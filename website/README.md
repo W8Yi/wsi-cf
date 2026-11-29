@@ -101,6 +101,41 @@ Text and section structure live in `index.html`, styles in `styles.css`, and
 interactions in `site.js`. Update the metadata/social image URLs in `index.html`
 if you change the hosting address.
 
+## Review the larger counterfactual collection
+
+The gallery adds **40 saved examples: 35 regional images and five whole-slide
+previews**. It spans breast, colorectal, head-and-neck, kidney, lung, and prostate
+settings, including lung subtype steering and three prostate morphology
+directions. Cancer type and image scope can be filtered independently.
+
+Open `/review.html` on your site, or `http://localhost:8000/review.html` during
+local preview. Inspect a pair with the comparison slider, mark **Keep / Maybe /
+Skip**, and optionally add a note. **Export review choices** downloads a JSON
+file with stable example IDs and your decisions. Choices stay in your browser’s
+local storage; they are not uploaded. Export before clearing browser storage.
+
+Ten examples have matching recorded whole-slide scores: five whole-slide
+previews and five edited lung regions whose features were reinserted for slide
+scoring. The other 30 are explicitly qualitative. A region image and a
+whole-slide classifier score are labeled separately.
+
+The curated source list is `gallery_selection.json`. `assets/gallery-data.json`
+contains exact source/manifest paths, source and exported-image checksums,
+recorded scores, and policy provenance. No tissue is retouched for the website.
+Selection is preliminary visual curation, not an independent pathology review;
+some saved examples have visible edit boundaries.
+
+To rebuild the gallery from retained experiment files:
+
+```bash
+/common/users/wq50/envs/pace/bin/python website/prepare_gallery.py
+```
+
+The local audit folder `artifacts/scale_gallery_review_20261128/` contains the
+broader candidate inventory, task-level candidate contact sheets, four contact
+sheets of the 40 selected examples, and `selected_examples.csv` with exact paths.
+Hosting the exported gallery needs no Python, model files, or raw slides.
+
 ## Scientific scope
 
 - The HPV images and probabilities are the historical **regional** showcase,
