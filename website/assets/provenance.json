@@ -1,0 +1,221 @@
+{
+  "note": "Images exported from saved project artifacts. No tissue generation or retouching was performed for this website.",
+  "assets": [
+    {
+      "asset": "assets/hpv-source.webp",
+      "source": "paper_example/showcase_smoothed28/source_region_actual.png",
+      "originalDimensions": [
+        2048,
+        2048
+      ],
+      "exportedDimensions": [
+        1400,
+        1400
+      ],
+      "sourceSha256": "47e65598741f1be3913c835115fb2fc2dfac06ca0867515873c4a59c619dc473",
+      "assetSha256": "a290b5d921e0548d90c17588bb18d90fd9e26f1409b158012cb5f1e8aea472fa",
+      "processing": "RGB conversion, aspect-preserving Lanczos resize, WebP quality 88"
+    },
+    {
+      "asset": "assets/hpv-counterfactual.webp",
+      "source": "paper_example/showcase_smoothed28/generated_showcase.png",
+      "originalDimensions": [
+        2048,
+        2048
+      ],
+      "exportedDimensions": [
+        1400,
+        1400
+      ],
+      "sourceSha256": "ea424fa7f359236b25625e0312436b13f2a077c207d4437f3a9ea1633bcb080e",
+      "assetSha256": "160b62df6e923c892eeb86d595a92d81cdf5250fe221d42fd325dd3a7a04c69c",
+      "processing": "RGB conversion, aspect-preserving Lanczos resize, WebP quality 88"
+    },
+    {
+      "asset": "assets/coad-source.webp",
+      "source": "paper_outputs/editing_setup_panels/coad_normal_tumor/normal_to_tumor__TCGA-AZ-6599_gx31_gy26/source_global_8x8_raw.png",
+      "originalDimensions": [
+        2048,
+        2048
+      ],
+      "exportedDimensions": [
+        1400,
+        1400
+      ],
+      "sourceSha256": "3ef65c20f4541ae4695fec8a7e8c8e62c4ae63f888cf329e0005db0d1d18d8a6",
+      "assetSha256": "2ad17ae28a0c9f1e03699cf700685a820f54fe878646b0f16897cfacc76b42bf",
+      "processing": "RGB conversion, aspect-preserving Lanczos resize, WebP quality 88"
+    },
+    {
+      "asset": "assets/coad-counterfactual.webp",
+      "source": "paper_outputs/editing_setup_panels/coad_normal_tumor/normal_to_tumor__TCGA-AZ-6599_gx31_gy26/counterfactual_global_8x8_raw.png",
+      "originalDimensions": [
+        2048,
+        2048
+      ],
+      "exportedDimensions": [
+        1400,
+        1400
+      ],
+      "sourceSha256": "3dd311b79252255278e6f79283a1ed31c72c6df522377de8c95379f285ba3b79",
+      "assetSha256": "700a961196a110e6089bada584145ff51989ddb71528abc704ecd03e68fde508",
+      "processing": "RGB conversion, aspect-preserving Lanczos resize, WebP quality 88"
+    },
+    {
+      "asset": "assets/whole-slide.webp",
+      "source": "paper_example/sae_concept_wsi_overlay/slides/TCGA-FF-8047-01Z-00-DX1/sample_thumbnail.png",
+      "originalDimensions": [
+        4096,
+        2938
+      ],
+      "exportedDimensions": [
+        1400,
+        1004
+      ],
+      "sourceSha256": "89b75063fdaa191d2952ca9b457ffe35526c13628eec7f05509db7adf0aed02a",
+      "assetSha256": "1a4da2844d2c641f4342ef9670f6ce7b1487271e5a2d13a6b94019041d2f482f",
+      "processing": "RGB conversion, aspect-preserving Lanczos resize, WebP quality 88"
+    },
+    {
+      "asset": "assets/concept-overlay.webp",
+      "source": "paper_example/sae_concept_wsi_overlay/slides/TCGA-FF-8047-01Z-00-DX1/winner_concept_per_tile_overlay.png",
+      "originalDimensions": [
+        4096,
+        2938
+      ],
+      "exportedDimensions": [
+        1400,
+        1004
+      ],
+      "sourceSha256": "fb43835adbb96a075c0b97f30e0d036009ec256278a74771bb57099204032b7b",
+      "assetSha256": "e2000d892d7c94697d7df1849025b86e027d473694cd314b653eb7643da16cb9",
+      "processing": "RGB conversion, aspect-preserving Lanczos resize, WebP quality 88"
+    },
+    {
+      "asset": "assets/stage-0.webp",
+      "source": "paper_example/showcase_smoothed28/progressive_stage_canvases/stage_00_original.png",
+      "originalDimensions": [
+        2048,
+        2048
+      ],
+      "exportedDimensions": [
+        1000,
+        1000
+      ],
+      "sourceSha256": "b8de694f23bcb27584d2dcdd1b8de3279be26327e5ba58c4720d3b0de3e70ed0",
+      "assetSha256": "fe0849d535314c8d4eddd0d825db6436172cada5b53988d38bb09be91a4d19e0",
+      "processing": "RGB conversion, aspect-preserving Lanczos resize, WebP quality 88"
+    },
+    {
+      "asset": "assets/stage-1.webp",
+      "source": "paper_example/showcase_smoothed28/progressive_stage_canvases/stage_01_after_r0_c1.png",
+      "originalDimensions": [
+        2048,
+        2048
+      ],
+      "exportedDimensions": [
+        1000,
+        1000
+      ],
+      "sourceSha256": "4df988d9f72af0e31dfa95ebbbabe175b7b53ac8455e4745b88beb41f3bc059e",
+      "assetSha256": "ac6b71371351c96d095ea77c9df69411e60729cc3db68c83d817bff6b6c5cb25",
+      "processing": "RGB conversion, aspect-preserving Lanczos resize, WebP quality 88"
+    },
+    {
+      "asset": "assets/stage-2.webp",
+      "source": "paper_example/showcase_smoothed28/progressive_stage_canvases/stage_02_after_r2_c0.png",
+      "originalDimensions": [
+        2048,
+        2048
+      ],
+      "exportedDimensions": [
+        1000,
+        1000
+      ],
+      "sourceSha256": "7d9d9612ab5f1896bf566ab616a7c9702eca2a478999cbf77b86abe8563a8af2",
+      "assetSha256": "46ae22b66560764f81419bcf6ce8aee9f13ede842bfb0fe7f19a36a78b6e1be3",
+      "processing": "RGB conversion, aspect-preserving Lanczos resize, WebP quality 88"
+    },
+    {
+      "asset": "assets/stage-3.webp",
+      "source": "paper_example/showcase_smoothed28/progressive_stage_canvases/stage_03_after_r2_c2.png",
+      "originalDimensions": [
+        2048,
+        2048
+      ],
+      "exportedDimensions": [
+        1000,
+        1000
+      ],
+      "sourceSha256": "3c4b8885fcc3e00cf2e80b4892eeef58d24e6026aa5f1ff569f380dd6c4ff9f8",
+      "assetSha256": "cb56c9e80cbab6d459f05b2108e1f36d4cc523e3682b31accc0aafb65462b133",
+      "processing": "RGB conversion, aspect-preserving Lanczos resize, WebP quality 88"
+    },
+    {
+      "asset": "assets/stage-4.webp",
+      "source": "paper_example/showcase_smoothed28/progressive_stage_canvases/stage_04_after_r0_c2.png",
+      "originalDimensions": [
+        2048,
+        2048
+      ],
+      "exportedDimensions": [
+        1000,
+        1000
+      ],
+      "sourceSha256": "6a9d7ddd56d7ec6df04c0a23522dee25ec678fd680bf44840b5f269e85efec96",
+      "assetSha256": "d1ea20aa7b5e5262169ad847825b742c817af180ed094c802ac45c69057de46b",
+      "processing": "RGB conversion, aspect-preserving Lanczos resize, WebP quality 88"
+    },
+    {
+      "asset": "assets/stage-5.webp",
+      "source": "paper_example/showcase_smoothed28/progressive_stage_canvases/stage_05_after_r1_c1.png",
+      "originalDimensions": [
+        2048,
+        2048
+      ],
+      "exportedDimensions": [
+        1000,
+        1000
+      ],
+      "sourceSha256": "4ca3d2badb6cc3dfb47a8d720bef1d19f26566b6237c7b6ec9b9fd10a914b94e",
+      "assetSha256": "c817542631efea045a2a0e32fe8505e98ce7dda7a14d7743adefd6976b3f139e",
+      "processing": "RGB conversion, aspect-preserving Lanczos resize, WebP quality 88"
+    },
+    {
+      "asset": "assets/stage-6.webp",
+      "source": "paper_example/showcase_smoothed28/progressive_stage_canvases/stage_06_after_r1_c0.png",
+      "originalDimensions": [
+        2048,
+        2048
+      ],
+      "exportedDimensions": [
+        1000,
+        1000
+      ],
+      "sourceSha256": "7a810507f6e855ccfbfdea29071958ba00ad7f6893be06f0416ab585409e7a01",
+      "assetSha256": "1bee8c3eb707e9e7a8e16ed00f3228cb14854362b756dc778dd83eddcd473ff5",
+      "processing": "RGB conversion, aspect-preserving Lanczos resize, WebP quality 88"
+    },
+    {
+      "asset": "assets/stage-7.webp",
+      "source": "paper_example/showcase_smoothed28/progressive_stage_canvases/stage_07_after_r2_c1.png",
+      "originalDimensions": [
+        2048,
+        2048
+      ],
+      "exportedDimensions": [
+        1000,
+        1000
+      ],
+      "sourceSha256": "db36df494ceeb8e9687b05ff8f3748b24389538e867f1d2833983ad17bf9e56b",
+      "assetSha256": "6856063b9e45b67b52388fd19f4b61a8e73afbc1c2c2524d6cd6bf4d1533c9b6",
+      "processing": "RGB conversion, aspect-preserving Lanczos resize, WebP quality 88"
+    }
+  ],
+  "dataSources": [
+    "paper_example/showcase_smoothed28/classifier_eval.json",
+    "paper_example/showcase_smoothed28/selection_progressive_edit_manifest.json",
+    "paper_example/showcase_smoothed28/14_progressive_stage_prediction_trajectory.csv",
+    "paper_outputs/editing_setup_panels/coad_normal_tumor/normal_to_tumor__TCGA-AZ-6599_gx31_gy26/panel_manifest.json"
+  ]
+}
